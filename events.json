@@ -1,24 +1,9 @@
 {
-  "generatedAt": "2026-12-03T04:37:18.582Z",
+  "generatedAt": "2026-12-04T05:43:53.400Z",
   "source": "https://www.lagrandemaison-peyriacdemer.fr/tourismevent",
   "sourceCredit": "Données : Comité Départemental du Tourisme de l'Aude (CDT11), via lagrandemaison-peyriacdemer.fr",
   "count": 120,
   "events": [
-    {
-      "id": "myPopover1",
-      "title": "FÉERIES DE NOËL - PATINOIRE",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-03",
-      "times": [
-        "11:00",
-        "21:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la République, 11100, NARBONNE",
-      "description": "Venez glisser, rire et profiter de bons moments en famille ou entre amis!"
-    },
     {
       "id": "myPopover2",
       "title": "FÉERIES DE NOËL - LES MANÈGES ENCHANTÉS",
@@ -52,21 +37,6 @@
       "description": "Basé à Montpellier, l’artiste autodidacte Mathieu Renault retravaille la matière qui jonche nos murs : les épaisseurs d’affiches accumulées dans la rue. Arrachage, « lacérage » puis recherches graphiques par le dessin et la peinture, lui permettent de révéler écrits, symboles, couleurs, et sens cachés dans des œuvres portant la diversité et la complexité du monde."
     },
     {
-      "id": "myPopover4",
-      "title": "EXPOSITION AU L.A.C",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/L.A.jpg?width=200",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "times": [
-        "14:00",
-        "18:00"
-      ],
-      "location": "SIGEAN",
-      "address": "1 Rue de la Berre, 11130, SIGEAN",
-      "description": "Deux expositions au L.A.C avec Lise Chevalier et Frédéric Khodja. Dans la seconde salle une exposition de Jean-Louis Bentajou."
-    },
-    {
       "id": "myPopover5",
       "title": "REGARDS INTÉRIEURS",
       "category": "culture",
@@ -82,65 +52,6 @@
       "location": "PEYRIAC-DE-MER",
       "address": "44 Rue des Carrierrettes, 11440, PEYRIAC-DE-MER",
       "description": "Exposition du 12 novembre au 30 janvier. \"Regards intérieurs\" de Siobhàn Sheehy"
-    },
-    {
-      "id": "myPopover6",
-      "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "times": [
-        "14:00",
-        "18:00"
-      ],
-      "location": "NARBONNE",
-      "address": "16 Place de l'Hôtel de Ville, Salle des Consuls, 11100, NARBONNE",
-      "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
-    },
-    {
-      "id": "myPopover7",
-      "title": "FÉERIES DE NOËL - SIGUE A OLIVIA EN SU FOOD TOUR",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "times": [
-        "10:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Centre Historique, 11100, NARBONNE",
-      "description": "Sigue a Olivia en su Food Tour Balade gourmande en espagnol Sigue a Olivia en un food tour en español por el centro histórico de Narbona y su mercado: un viaje sabroso en el tiempo con anécdotas y degustaciones de los productos típicos de nuestra región. Amigos gourmets, ino esperen más y vengan a probarlo! Adultos: 15 € | Niños (6-12): 10 € Inscription sur le site et à l'accueil de l'Office de Tourisme"
-    },
-    {
-      "id": "myPopover8",
-      "title": "FÉERIES DE NOËL - ANIMATION MUSICALE",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "times": [
-        "19:00",
-        "21:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la République, Les Barques, 11100, NARBONNE",
-      "description": "Blues Eyes Animation musicale proposée par le Hangar Musical. Des émotions en mouvement et une ambiance chaleureuse au cœur des chalets gourmands du marché de Noël."
-    },
-    {
-      "id": "myPopover9",
-      "title": "FÉERIES DE NOËL - STUDIO PHOTO DU PÈRE NOËL",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "times": [
-        "16:00",
-        "19:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la Madeleine, Passage de l'Ancre, 11100, NARBONNE",
-      "description": "Cour de la Madeleine, passage de l'Ancre du Palais-Musée Venez rencontrer le Père Noël dans son studio et profitez d'un moment privilégié pour prendre une jolie photo souvenir en famille!"
     },
     {
       "id": "myPopover10",
@@ -173,21 +84,6 @@
       "location": "NARBONNE",
       "address": "30B Rue de l'Ancienne Porte Neuve, 11100, NARBONNE",
       "description": "Pendant plusieurs semaines, le photographe Julien Vittecoq s’est immergé au coeur de Razimbaud. De ses rencontres avec les habitants, commerçants et associations est née une série de portraits photographiques visant à sublimer l’identité du quartier. Dans le prolongement de cette démarche, c’est la documentariste Alice Roy qui est allée à la rencontre des habitants afin de recueillir leurs histoires, à écouter au coeur de l’exposition."
-    },
-    {
-      "id": "myPopover12",
-      "title": "MARCHÉ DE PLEIN VENT",
-      "category": "animation",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-PLEIN-VENT.jpg?width=200",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "times": [
-        "07:00",
-        "13:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la République et Cours Mirabeau, 11100, NARBONNE",
-      "description": "Marché de plein vent tous produits en cœur de ville, le long du canal de la Robine. Lors d’événements majeurs ayant lieu sur le Cours Mirabeau et le Cours de la République, le marché est déplacé sur les quais Victor Hugo et Vallière."
     },
     {
       "id": "myPopover13",
@@ -1805,6 +1701,106 @@
       "location": "NARBONNE",
       "address": "Poste N°1, Esplanade Didier Mouly, 11100, NARBONNE",
       "description": "Arrivée du Père Noël à Narbonne-Plage ! Visite magique du Père Noël en calèche suivie d'un rassemblement convivial près du grand sapin. Plage (poste 1) puis esplanade Didier-Mouly"
+    },
+    {
+      "id": "myPopover130",
+      "title": "FÉERIES DE NOËL - CONCERT NARBONNE-PLAGE",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "times": [
+        "20:00"
+      ],
+      "location": "NARBONNE",
+      "address": "29 Avenue du Théâtre, 11100, NARBONNE",
+      "description": "CONCERT MACK La Vibe by Jerry Wallis, House Electro Poр Soirée dansante animée par Jerry Wallis et les DJ du collectif The Gang dans une ambiance très chaleureuse. Entrée libre (dans la limite des places disponibles) A l'Espace Dominique-Baudis"
+    },
+    {
+      "id": "myPopover131",
+      "title": "FÉERIES DE NOËL - BAR À PAILLETTES",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "times": [
+        "15:00",
+        "17:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Hall de l'Hôtel de ville, 11100, NARBONNE",
+      "description": "Bar à paillettes. Atelier de maquillage pour faire briller le visage des plus petits. Hall de l'Hôtel de Ville"
+    },
+    {
+      "id": "myPopover132",
+      "title": "FÉERIES DE NOËL - LES MASCOTTES EN FÊTE",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "times": [
+        "15:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours de la République, 11100, NARBONNE",
+      "description": "Les Mascottes en Fête, animation de rue. Partagez des moments de tendresse, câlins et photos avec de géantes peluches au cœur des rues commerçantes."
+    },
+    {
+      "id": "myPopover135",
+      "title": "FÉERIES DE NOËL - DÉAMBULATION MUSICALE",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "times": [
+        "15:30"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours de la République, 11100, NARBONNE",
+      "description": "Christmas Pocket, déambulation musicale De la magie des chants de Noël aux mélodies inoubliables des dessins animés, le groupe propose un répertoire festif, familial et entraînant qui séduira les petits et les grands. En cœur de ville"
+    },
+    {
+      "id": "myPopover137",
+      "title": "FÉERIES DE NOËL - CONCERT DES ORCHESTRES DU PATIO DES ARTS",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "times": [
+        "18:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Salle des Synodes, 11100, NARBONNE",
+      "description": "Concert des orchestres du Patio des Arts. Traditionnel concert d'ensembles et d'orchestres dirigés par F. Gibert, P. Perrin et B. Lefèvre. Entrée libre (dans la limite des places disponibles) Palais-Musée des Archevêques, salle des Synode"
+    },
+    {
+      "id": "myPopover138",
+      "title": "CONCOURS DE TAROT",
+      "category": "sportandleisure",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/tarot-pln.jpg?width=200",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "times": [
+        "14:00"
+      ],
+      "location": "PORT-LA-NOUVELLE",
+      "address": "976 Boulevard de l'Avenir, 11210, PORT-LA-NOUVELLE",
+      "description": "Concours de tarot hebdomadaire les samedis à 14h organisé par le tarot club Nouvellois Renseignements et inscriptions : 06.95.31.98.28 ou 06.62.39.99.25"
+    },
+    {
+      "id": "myPopover139",
+      "title": "FÉERIES DE NOËL - LES MANÈGES ENCHANTÉS",
+      "category": "sportandleisure",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "times": [
+        "11:00",
+        "23:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours Mirabeau, Parvis des Halles, 11100, NARBONNE",
+      "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
     }
   ]
 }
