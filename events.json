@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T16:40:51.573Z",
+  "generatedAt": "2026-12-08T16:14:23.916Z",
   "source": "https://www.lagrandemaison-peyriacdemer.fr/tourismevent",
   "sourceCredit": "Données : Comité Départemental du Tourisme de l'Aude (CDT11), via lagrandemaison-peyriacdemer.fr",
-  "count": 102,
+  "count": 100,
   "events": [
     {
       "id": "myPopover1",
@@ -63,36 +63,6 @@
       "location": "NARBONNE",
       "address": "16 Place de l'Hôtel de Ville, 11100, NARBONNE",
       "description": "Palais des Archevêques, salle des Consuls (accès libre) Les ludothèques de la Ville vous donnent rendez-vous au cœur de la magie des féeries ! Poussez les portes du Palais du Jeu et découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
-    },
-    {
-      "id": "myPopover5",
-      "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "times": [
-        "14:00",
-        "18:00"
-      ],
-      "location": "NARBONNE",
-      "address": "16 Place de l'Hôtel de Ville, Salle des Consuls, 11100, NARBONNE",
-      "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
-    },
-    {
-      "id": "myPopover6",
-      "title": "FÉERIES DE NOËL - VISITA GUIADA EN ESPAÑOL - PALACIO Y CATEDRAL",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "times": [
-        "11:00",
-        "15:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Centre-ville, 11100, NARBONNE",
-      "description": "Descubrimiento guiado en español de la monumentalidad del Palacio de los Arzobispos y la Catedral. Adultes 8 € - Estudiantes 5 € Gratis: menos 18 años Inscriptions sur place ou sur visitesguidees@mairie-narbonne.fr"
     },
     {
       "id": "myPopover7",
