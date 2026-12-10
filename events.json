@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T18:41:58.826Z",
+  "generatedAt": "2026-12-10T20:35:55.090Z",
   "source": "https://www.lagrandemaison-peyriacdemer.fr/tourismevent",
   "sourceCredit": "Données : Comité Départemental du Tourisme de l'Aude (CDT11), via lagrandemaison-peyriacdemer.fr",
-  "count": 110,
+  "count": 102,
   "events": [
     {
       "id": "myPopover1",
@@ -99,21 +99,6 @@
       "description": "Basé à Montpellier, l’artiste autodidacte Mathieu Renault retravaille la matière qui jonche nos murs : les épaisseurs d’affiches accumulées dans la rue. Arrachage, « lacérage » puis recherches graphiques par le dessin et la peinture, lui permettent de révéler écrits, symboles, couleurs, et sens cachés dans des œuvres portant la diversité et la complexité du monde."
     },
     {
-      "id": "myPopover7",
-      "title": "FÉÉRIES DE NOËL - DESSINE-MOI MON LIEU PRÉFÉRÉ À MAIN LEVÉE",
-      "category": "tradition",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2025.jpg?width=200",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-09",
-      "times": [
-        "16:00",
-        "19:00"
-      ],
-      "location": "NARBONNE",
-      "address": "16 Place de l'Hôtel de Ville, 11100, NARBONNE",
-      "description": "LUDOVIC – L'art du dessin architectural à main levée, après une riche carrière dans le secteur du bâtiment au contact des architectes et bâtisseurs, LUDOVIC revient à sa passion première : le dessin. À l’ère du tout-numérique et de l’intelligence artificielle, l'artiste fait le choix engagé de perpétuer un art visuel traditionnel et authentique. À partir de simples photographies. Il réalise des portraits architecturaux à main levée, qu'il s'agisse de monuments historiques, de maisons de famille ou de façades industrielles et commerciales. Avec précision et sensibilité, LUDOVIC capte l’essence, la mémoire et l'âme de vos lieux préférés pour les immortaliser sur le papier."
-    },
-    {
       "id": "myPopover8",
       "title": "FÉÉRIES DE NOËL - PAUSE À RAZIMBAUD",
       "category": "tradition",
@@ -129,116 +114,6 @@
       "location": "NARBONNE",
       "address": "30B Rue de l'Ancienne Porte Neuve, 11100, NARBONNE",
       "description": "Pendant plusieurs semaines, le photographe Julien Vittecoq s’est immergé au coeur de Razimbaud. De ses rencontres avec les habitants, commerçants et associations est née une série de portraits photographiques visant à sublimer l’identité du quartier. Dans le prolongement de cette démarche, c’est la documentariste Alice Roy qui est allée à la rencontre des habitants afin de recueillir leurs histoires, à écouter au coeur de l’exposition."
-    },
-    {
-      "id": "myPopover9",
-      "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "times": [
-        "09:30",
-        "12:00",
-        "14:00",
-        "18:00"
-      ],
-      "location": "NARBONNE",
-      "address": "16 Place de l'Hôtel de Ville, Salle des Consuls, 11100, NARBONNE",
-      "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
-    },
-    {
-      "id": "myPopover10",
-      "title": "FÉERIES DE NOËL - BALADE ARTISANALE DANS LE QUARTIER DE BOURG",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "times": [
-        "14:30"
-      ],
-      "location": "NARBONNE",
-      "address": "Quartier de Bourg, 11100, NARBONNE",
-      "description": "Balade artisanale dans le quartier de Bourg. Visite guidée artisanale, poussez les portes d'un Narbonne méconnu et découvrez le quartier du Bourg, berceau historique des artisans et des commerçants. Une visite vivante et authentique, au plus près de l'âme du quartier. 8€ par personne. Inscription sur le site et à l'accueil de l'Office de Tourisme"
-    },
-    {
-      "id": "myPopover11",
-      "title": "MARCHÉ DE PORT LEUCATE",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Marche-leucate--2.jpg?width=200",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "times": [
-        "08:00",
-        "13:00"
-      ],
-      "location": "LEUCATE",
-      "address": "11370, LEUCATE",
-      "description": "Le long des quais et dans la Rue de la Vixiège toute l'année C'est le rendez-vous pour rencontrer les producteurs locaux et faire le plein de fruits et légumes frais, de poissons, de plats cuisinés. Pour se faire plaisir : bijoux, vêtements, artisanat... Toute l'année, les mercredis et dimanches"
-    },
-    {
-      "id": "myPopover12",
-      "title": "FÉERIES DE NOËL - STUDIO PHOTO DU PÈRE NOËL",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "times": [
-        "10:00",
-        "12:00",
-        "14:00",
-        "19:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la Madeleine, Passage de l'Ancre, 11100, NARBONNE",
-      "description": "Cour de la Madeleine, passage de l'Ancre du Palais-Musée Venez rencontrer le Père Noël dans son studio et profitez d'un moment privilégié pour prendre une jolie photo souvenir en famille!"
-    },
-    {
-      "id": "myPopover13",
-      "title": "FÉERIES DE NOËL - NOËL À SAINT -JEAN-SAINT-PIERRE",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "times": [
-        "13:30",
-        "16:30"
-      ],
-      "location": "NARBONNE",
-      "address": "Rue Saint Salvayre, 11100, NARBONNE",
-      "description": "Noël à Saint-Jean-SaintPierre. Après-midi festif proposant châteaux gonflables, maquillage et ateliers ludiques. Gratuit (enfants sous la responsabilité d'un parent) Au Stade Saint-Salvayre"
-    },
-    {
-      "id": "myPopover14",
-      "title": "PALAIS DU JEU",
-      "category": "sportandleisure",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2025.jpg?width=200",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "times": [
-        "09:30",
-        "12:00",
-        "14:00",
-        "18:00"
-      ],
-      "location": "NARBONNE",
-      "address": "16 Place de l'Hôtel de Ville, 11100, NARBONNE",
-      "description": "Palais des Archevêques, salle des Consuls (accès libre) Les ludothèques de la Ville vous donnent rendez-vous au cœur de la magie des féeries ! Poussez les portes du Palais du Jeu et découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
-    },
-    {
-      "id": "myPopover15",
-      "title": "MARCHÉ HEBDOMADAIRE",
-      "category": "animation",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/marches-2023.jpg?width=200",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "times": [
-        "08:00",
-        "13:00"
-      ],
-      "location": "PORT-LA-NOUVELLE",
-      "address": "Place Léon Blum, 11210, PORT-LA-NOUVELLE",
-      "description": "Marché de plein vent traditionnel, tous les mercredis et samedis matins"
     },
     {
       "id": "myPopover16",
