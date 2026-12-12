@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:43:16.995Z",
+  "generatedAt": "2026-12-12T20:25:53.076Z",
   "source": "https://www.lagrandemaison-peyriacdemer.fr/tourismevent",
   "sourceCredit": "Données : Comité Départemental du Tourisme de l'Aude (CDT11), via lagrandemaison-peyriacdemer.fr",
   "count": 120,
@@ -50,21 +50,6 @@
       "location": "NARBONNE",
       "address": "Place Roger Salengro, 11100, NARBONNE",
       "description": "Marie-Claude Canet expose ses aquarelles dans le hall d'entrée et la salle d'expo de la Maison des Jeunes. Expo double sur les paysages marins et sur les derniers incendies de cet été 2025 en Corbières \"Entre eau et feu\" Vernissage le vendredi 11 décembre à 18h 30 ADHERENTS MJC du lundi au vendredi 9h-22h/ samedi 9h-17h"
-    },
-    {
-      "id": "myPopover4",
-      "title": "FÉERIES DE NOËL - LES MANÈGES ENCHANTÉS",
-      "category": "sportandleisure",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-11",
-      "times": [
-        "11:00",
-        "21:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours Mirabeau, Parvis des Halles, 11100, NARBONNE",
-      "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
     },
     {
       "id": "myPopover5",
@@ -118,51 +103,6 @@
       "description": "Exposition du 12 novembre au 30 janvier. \"Regards intérieurs\" de Siobhàn Sheehy"
     },
     {
-      "id": "myPopover8",
-      "title": "PALAIS DU JEU",
-      "category": "sportandleisure",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2025.jpg?width=200",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-11",
-      "times": [
-        "14:00",
-        "18:00"
-      ],
-      "location": "NARBONNE",
-      "address": "16 Place de l'Hôtel de Ville, 11100, NARBONNE",
-      "description": "Palais des Archevêques, salle des Consuls (accès libre) Les ludothèques de la Ville vous donnent rendez-vous au cœur de la magie des féeries ! Poussez les portes du Palais du Jeu et découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
-    },
-    {
-      "id": "myPopover9",
-      "title": "ATELIER DE NOËL",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Marche-Noel-Pixabay-4.jpg?width=200",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "times": [
-        "16:45",
-        "18:00"
-      ],
-      "location": "ARMISSAN",
-      "address": "Place Léon Blum, 11110, ARMISSAN",
-      "description": "Atelier de Noël: Fabrique tes décorations de Noël ! Organisé par la Ludothèque Armissan et Environs"
-    },
-    {
-      "id": "myPopover10",
-      "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "times": [
-        "14:00",
-        "18:00"
-      ],
-      "location": "NARBONNE",
-      "address": "16 Place de l'Hôtel de Ville, Salle des Consuls, 11100, NARBONNE",
-      "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
-    },
-    {
       "id": "myPopover11",
       "title": "FÉERIES DE NOËL - PATINOIRE",
       "category": "culture",
@@ -176,34 +116,6 @@
       "location": "NARBONNE",
       "address": "Cours de la République, 11100, NARBONNE",
       "description": "Venez glisser, rire et profiter de bons moments en famille ou entre amis!"
-    },
-    {
-      "id": "myPopover12",
-      "title": "FÉERIES DE NOËL - VISITE GUIDÉE PALAIS DES ARCHEVÊQUES",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "times": [
-        "11:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Centre-ville, 11100, NARBONNE",
-      "description": "Le palais des Archevêques, du palais roman à l'Hôtel de Ville. Visite guidée Inscriptions sur place ou sur visitesguidees@mairie-narbonne.fr"
-    },
-    {
-      "id": "myPopover13",
-      "title": "FILM L'ANGLAISE & LE DUC",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/l-anglaise-et-le-duc.jpg?width=200",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "times": [
-        "18:30"
-      ],
-      "location": "NARBONNE",
-      "address": "4 rue du Lieutenant-Colonel Deymes, 11100, NARBONNE",
-      "description": "Sous la Révolution, la vie périlleuse d’une belle anglaise royaliste résidant en France et ses relations, tantôt tendres, tantôt orageuses, avec le duc d’Orléans, cousin de Louis XVI, mais acquis aux idées révolutionnaires. Soirée exceptionnelle en présence de l’acteur Jean-Claude Dreyfus."
     },
     {
       "id": "myPopover14",
@@ -223,65 +135,6 @@
       "description": "Vincenzo Galati, peintre, invite Cécile Cholley, photographe à partager les murs de son atelier le temps d’une rencontre. La peinture et la photographie s’observent, s’apprivoisent pour finalement se conjuguer : un nouvel univers se dessine. L’atelier de Vincent Galati est ouvert aux amoureux des arts, invitant à la rencontre, à une parenthèse de poésie graphique. Vincenzo Galati : Entre art et gastronomie, une quête d’émotions. Artiste-peintre et cuisinier Vincenzo Galati cultive un univers artistique nourri par son parcours atypique et sa passion pour les matières, les couleurs et les émotions. À l’image d’un chef composant ses plats, il travaille ses toiles comme des créations à part entière, recherchant l’alchimie des textures, des couleurs et des formes. Au cœur de sa création, l’âme humaine et ses émotions occupent une place essentielle. Cécile Cholley : Révéler l’invisible avec poésie. Révélée lors du Festival Hors Cadre de Béziers en 2026, Cécile Cholley explore l’art photographique avec un regard singulier : des territoires inconnus se révèlent. Elle ouvre un espace de projection intime, à la frontière entre le réel et l’abstraction. Le regard hésite : un continent inconnu, un visage tapi dans l’ombre, une genèse, une disparition ? À vous d’inventer votre propre récit. Vernissage : le 11 décembre à 18h30"
     },
     {
-      "id": "myPopover15",
-      "title": "POISSONNIER SUR LA PLACE DU MARCHÉ",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/VENTE-POISSONS.jpg?width=200",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "times": [
-        "08:30",
-        "10:00"
-      ],
-      "location": "LA PALME",
-      "address": "11480, LA PALME",
-      "description": "Du poisson frais chaque semaine à La Palme ! Dans le cadre de sa volonté de dynamiser le village, la ville de La Palme agit pour développer les commerces de proximité, soutenir les professionnels et faciliter le quotidien des habitants. C’est dans cet esprit qu’une nouvelle offre s’installe au cœur du village à partir du 15 mai 2026, tous les vendredis, retrouvez la poissonnerie Septimanie by Rico sur la Place du 18 Juin 1940 (Près de la Salle des fête Jean Moulin. Accès principal depuis l'avenue de la Mer), de 8h30 à 10h. Venez profiter d’une sélection de poissons et fruits de mer frais : dorade royale, bar sauvage, moules, crevettes… * Produits frais * Qualité garantie * Service de proximité À travers cette initiative, la commune affirme son engagement pour : * faire vivre le cœur de village toute l’année * encourager les circuits courts et la consommation locale * renforcer le lien entre habitants et commerçants Une action concrète pour un village plus vivant, plus pratique et toujours plus attractif"
-    },
-    {
-      "id": "myPopover16",
-      "title": "FÉERIES DE NOËL - STUDIO PHOTO DU PÈRE NOËL",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "times": [
-        "16:00",
-        "19:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la Madeleine, Passage de l'Ancre, 11100, NARBONNE",
-      "description": "Cour de la Madeleine, passage de l'Ancre du Palais-Musée Venez rencontrer le Père Noël dans son studio et profitez d'un moment privilégié pour prendre une jolie photo souvenir en famille!"
-    },
-    {
-      "id": "myPopover17",
-      "title": "FÉERIES DE NOËL - BALADE GOURMANDE",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "times": [
-        "10:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Halles de Narbonne, 11100, NARBONNE",
-      "description": "Balade gourmande : Visite guidée et dégustation, un voyage à travers l'histoire et ses saveurs! Lors de cette balade, vous dégusterez des produits emblématiques de la Côte du Midi. Tarif adulte: 15 € Tarif enfant (6-12 ans): 10 € Renseignements et réservation auprès de l'Office de Tourisme de la Côte du Midi."
-    },
-    {
-      "id": "myPopover18",
-      "title": "FÊTE DE ST PAUL-SERGE",
-      "category": "religious",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/basilique-saint-paul-narbonne.jpg?width=200",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "times": [
-        "15:00",
-        "21:00"
-      ],
-      "location": "NARBONNE",
-      "address": "1 Rue de l'Hôtel Dieu, 11100, NARBONNE",
-      "description": "La paroisse vous invite à honorer saint Paul-Serge, premier évêque de Narbonne et saint patron de la ville. Pour la troisième année consécutive, cette tradition ancienne revit : un moment de rassemblement, de convivialité et de transmission, ouvert à tous. 15h : Visite de la Basilique 17h30 : Départ de la procession 18h30 : Messe solennelle 19h30 : Moment festif"
-    },
-    {
       "id": "myPopover19",
       "title": "LA FORET ENCHANTEE",
       "category": "tradition",
@@ -294,20 +147,6 @@
       "location": "PORT-LA-NOUVELLE",
       "address": "11210, PORT-LA-NOUVELLE",
       "description": "Ouverture de la patinoire et des chalets tous les jours à 16h"
-    },
-    {
-      "id": "myPopover20",
-      "title": "OUVERTURE DE LA FORET ENCHANTEE",
-      "category": "tradition",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Affiche-feerique-de-Noel-a-Port-la-Nouvelle-2.jpg?width=200",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "times": [
-        "17:00"
-      ],
-      "location": "PORT-LA-NOUVELLE",
-      "address": "Place Léon Blum, 11210, PORT-LA-NOUVELLE",
-      "description": "OUVERTURE DE LA FORÊT Maquillage Parade de mascottes Promenade en calèche Animation musicale avec “Disco Toon's"
     },
     {
       "id": "myPopover21",
@@ -1783,6 +1622,167 @@
       "location": "NARBONNE",
       "address": "Cours Mirabeau, Parvis des Halles, 11100, NARBONNE",
       "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
+    },
+    {
+      "id": "myPopover134",
+      "title": "ENSEMBLE MONDONVILLE - UN NOEL BAROQUE",
+      "category": "sportandleisure",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Affiche-Ensemble-Mondonville-Concert-Bize-2026.jpg?width=200",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "times": [
+        "18:00"
+      ],
+      "location": "BIZE-MINERVOIS",
+      "address": "11120, BIZE-MINERVOIS",
+      "description": "Composé de musiciens narbonnais, l’Ensemble Mondonville met en valeur le répertoire baroque des XVIIème et XVIIIème siècles. Le programme de ce concert de Noël mêlera œuvres instrumentales et vocales, dévoilant notamment quelques pages baroques méridionales... Musiciens : Fanny et Cécile Bellaube : violons Blandine Moreau : alto Stéphanie Leclercq : mezzo-soprano Marc Blaise : hautbois et flûtes Jean-Charles Viven : basson Lucie Hallé : violoncelle Samuel Poujade : orgue Entrée libre"
+    },
+    {
+      "id": "myPopover135",
+      "title": "FÉÉRIES DE NOËL - DESSINE-MOI MON LIEU PRÉFÉRÉ À MAIN LEVÉE",
+      "category": "tradition",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2025.jpg?width=200",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "times": [
+        "11:00",
+        "18:00"
+      ],
+      "location": "NARBONNE",
+      "address": "16 Place de l'Hôtel de Ville, 11100, NARBONNE",
+      "description": "LUDOVIC – L'art du dessin architectural à main levée, après une riche carrière dans le secteur du bâtiment au contact des architectes et bâtisseurs, LUDOVIC revient à sa passion première : le dessin. À l’ère du tout-numérique et de l’intelligence artificielle, l'artiste fait le choix engagé de perpétuer un art visuel traditionnel et authentique. À partir de simples photographies. Il réalise des portraits architecturaux à main levée, qu'il s'agisse de monuments historiques, de maisons de famille ou de façades industrielles et commerciales. Avec précision et sensibilité, LUDOVIC capte l’essence, la mémoire et l'âme de vos lieux préférés pour les immortaliser sur le papier."
+    },
+    {
+      "id": "myPopover136",
+      "title": "MARCHÉ BIO",
+      "category": "animation",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-BIO-4.jpg?width=200",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "times": [
+        "07:00",
+        "13:00"
+      ],
+      "location": "NARBONNE",
+      "address": "11100, NARBONNE",
+      "description": "\"Mettez du Bio dans votre assiette!\". Plus d'un français sur 4 consomme régulièrement des produits issus de l'agriculture biologique. Pourquoi pas vous ? Venez découvrir le marché Bio de Narbonne, tous les samedis matin !"
+    },
+    {
+      "id": "myPopover137",
+      "title": "MARCHÉ DE PLEIN VENT SAINT-JEAN SAINT-PIERRE",
+      "category": "animation",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-ST-JEAN-ST-PIERRE.jpg?width=200",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "times": [
+        "07:00",
+        "13:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Avenue de la Naïade, Parking de la Maison des Services, 11100, NARBONNE",
+      "description": "Marché de plein vent (tous produits) dans le quartier de St-Jean-St-Pierre, sur le parking de la Maison des Services avenue de la Naïade, tous les samedis matin de 7h à 13h."
+    },
+    {
+      "id": "myPopover138",
+      "title": "MARCHÉ HEBDOMADAIRE",
+      "category": "animation",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/marches-2023.jpg?width=200",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "times": [
+        "08:00",
+        "13:00"
+      ],
+      "location": "PORT-LA-NOUVELLE",
+      "address": "Place Léon Blum, 11210, PORT-LA-NOUVELLE",
+      "description": "Marché de plein vent traditionnel, tous les mercredis et samedis matins"
+    },
+    {
+      "id": "myPopover139",
+      "title": "ATELIER DO-IN HIVER",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/LE-SABLIER.jpg?width=200",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "times": [
+        "10:00",
+        "12:00"
+      ],
+      "location": "NARBONNE",
+      "address": "1 Rue Benoît Malon, 11100, NARBONNE",
+      "description": "Venez découvrir l'atelier Do-in hiver par Caroline Frank pour découvrir les spécificités énergétiques de l’intersaison et ici particulièrement entre automne et hiver et apprendre à stimuler les points d’acupression des méridiens Reins et Vessie Au programme : automassages, mouvements, respiration, localisation et pratique des points Un atelier pour mieux comprendre les besoins du corps en hiver et repartir avec des gestes simples à refaire chez soi."
+    },
+    {
+      "id": "myPopover140",
+      "title": "MAGIC NOËL",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Magic-NOEL-2.jpg?width=200",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "times": [
+        "16:00"
+      ],
+      "location": "FLEURY",
+      "address": "Place Jean Moulin, 11560, FLEURY",
+      "description": "Magic Noël à Fleury ! 16h : Stand de maquillage gratuit, sculpteur de ballon... 16h30 : Défilé de mascottes 18h30 : Spectacle de Magie par le grand Manorick « Le maitre de la magie » 20h : Concert de noël par « Madame - Messieurs » Chalets gourmands : écailler MARINO, chocolatier Jean-Luc PARRA, Bar Le Pérignan, restaurateurs (d'Ici et d'Ailleurs, Le Petit Gourmand) et association (l'Olympique de Fleury), bières artisanale La Couveuse, vignerons de la commune"
+    },
+    {
+      "id": "myPopover141",
+      "title": "UN NOËL FAIT MAIN",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Sans-titre-1-234.jpg?width=200",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "times": [
+        "10:00",
+        "18:00"
+      ],
+      "location": "PEYRIAC-DE-MER",
+      "address": "7 Rue du Marché, 11440, PEYRIAC-DE-MER",
+      "description": "Portes ouvertes & Atelier Poterie Réalisation d'une boule de Noël en argile polie selon la technique du Hikaru Dorodango Sur inscription à boutiqueterresdaude@gmail.com"
+    },
+    {
+      "id": "myPopover142",
+      "title": "LE MUSÉE DES ÉMOTIONS",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/narboVia-2021--cr-Amelie-Firmin--1-.jpg?width=200",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "times": [
+        "10:30"
+      ],
+      "location": "NARBONNE",
+      "address": "2 Avenue André Mècle, 11100, NARBONNE",
+      "description": "VISITE DES BOUTS-D’CHOU Accompagnés par l’album jeunesse La couleur des émotions, les petits visiteurs sont amenés à observer, mimer, reconnaître et ressentir les émotions. La visite est suivie d’un atelier d’expression plastique (collage, dessin, etc). Une première découverte du musée haute en couleurs !"
+    },
+    {
+      "id": "myPopover143",
+      "title": "LOTO",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/loto-31.jpg?width=200",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "times": [
+        "15:00"
+      ],
+      "location": "FLEURY",
+      "address": "2 Chemin de Pissevache, 11560, FLEURY",
+      "description": "Loto du Bouchon Pérignanais 15h00, Base des loisirs des Lagunes Saint-Pierre la mer"
+    },
+    {
+      "id": "myPopover144",
+      "title": "LUMIÈRES D'AFRIQUE",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "times": [
+        "17:30",
+        "20:00"
+      ],
+      "location": "SIGEAN",
+      "address": "19 Chemin Hameau du Lac, 11130, SIGEAN",
+      "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
     }
   ]
 }
