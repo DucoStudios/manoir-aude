@@ -1,11 +1,43 @@
 {
-  "generatedAt": "2026-12-24T12:08:43.982Z",
+  "generatedAt": "2026-12-25T11:57:21.094Z",
   "source": "https://www.lagrandemaison-peyriacdemer.fr/tourismevent",
   "sourceCredit": "Données : Comité Départemental du Tourisme de l'Aude (CDT11), via lagrandemaison-peyriacdemer.fr",
-  "count": 99,
+  "count": 102,
   "events": [
     {
       "id": "myPopover1",
+      "title": "CHRONOPOLIS",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Capture-155.PNG?width=200",
+      "startDate": "2026-05-08",
+      "endDate": "2027-01-03",
+      "times": [
+        "10:00",
+        "12:30",
+        "14:00",
+        "18:00"
+      ],
+      "location": "NARBONNE",
+      "address": "16 Place de l'Hôtel de Ville, 11100, NARBONNE",
+      "description": "Marchez à travers les siècles sans quitter Narbonne ! La Ville de Narbonne vous invite à découvrir \"Chronopolis\", une exposition immersive pour explorer la ville autrement. Projections monumentales, cartographies et dispositifs numériques vous guideront à travers les grandes transformations urbaines et les traces du passé encore visibles aujourd’hui. Une expérience interactive, accessible à tous, pour (re)découvrir la richesse patrimoniale de la ville. Ouvert de 10h à 12h30 et de 14h à 18h."
+    },
+    {
+      "id": "myPopover2",
+      "title": "PARCOURS D'ART CONTEMPORAIN : LE SOUFFLE DU TEMPS",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/le-souffle-du-temps-6.jpg?width=200",
+      "startDate": "2026-05-19",
+      "endDate": "2027-01-03",
+      "times": [
+        "10:00",
+        "18:00"
+      ],
+      "location": "NARBONNE",
+      "address": "2 Avenue André Mècle, 11100, NARBONNE",
+      "description": "Pour fêter ses 5 ans, le musée Narbo Via invite l’artiste franco-chinoise Jiang Qiong Er à dialoguer avec ses collections avec le parcours d’art contemporain « Le Souffle du Temps ». Au cœur des collections du Musée, Jiang Qiong Er a imaginé une rencontre inédite entre ses œuvres et la civilisation romaine, jouant sur les résonances entre les formes, les matières, les symboles et les strates du temps."
+    },
+    {
+      "id": "myPopover3",
       "title": "EXPOSITION : CHEMIN DE VIE",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Affiche-Chemins-de-vie.jpg?width=200",
@@ -17,7 +49,60 @@
       "description": "Fanette Bruel, Bernadette Marty, Céline Alcoser & Béatrice Gerbaud-Nieto vous présentent leurs œuvres. (Peinture, photographies, céramique et encre)"
     },
     {
+      "id": "myPopover4",
+      "title": "FÉERIES DE NOËL - SON & LUMIÈRE",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2026-11-28",
+      "endDate": "2027-01-03",
+      "times": [
+        "18:30",
+        "20:30"
+      ],
+      "location": "NARBONNE",
+      "address": "11100, NARBONNE",
+      "description": "Retrouvez la magie, l'émerveillement et l'insouciance de l'enfance à travers ces nuits merveilleuses qui précèdent Noël : au fil du rêve, les jouets prennent vie et entraînent petits et grands dans des mondes magiques, spectaculaires, surprenants et féériques, enveloppant toute la place de l'Hôtel-de-Ville. Une expérience visuelle et sonore à vivre en famille ou entre amis, imaginée par Christian Salès, Architecte des Imaginaires."
+    },
+    {
       "id": "myPopover5",
+      "title": "LA FORET ENCHANTEE",
+      "category": "tradition",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Affiche-feerique-de-Noel-a-Port-la-Nouvelle.jpg?width=200",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-02",
+      "times": [
+        "16:00"
+      ],
+      "location": "PORT-LA-NOUVELLE",
+      "address": "11210, PORT-LA-NOUVELLE",
+      "description": "Ouverture de la patinoire et des chalets tous les jours à 16h"
+    },
+    {
+      "id": "myPopover6",
+      "title": "ARTISTES SANS FRONTIERES : EXPOSITION INTERNATIONALE",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/artistes-sans-frontieres-.jpg?width=200",
+      "startDate": "2026-12-16",
+      "endDate": "2027-01-02",
+      "times": [],
+      "location": "NARBONNE",
+      "address": "53 Rue Droite, 11100, NARBONNE",
+      "description": "Cet événement constitue la première présentation publique d’une nouvelle association culturelle internationale en cours de création à Narbonne. Il réunit des artistes et artisans d’origine étrangère (Japon, Ukraine, Biélorussie) installés dans notre région, désireux de partager leur savoir-faire avec les Narbonnais et de contribuer au dynamisme culturel du centre-ville pendant les fêtes de fin d’année. Contacts : +33 7 88 10 59 02 / 07 43 61 27 92 | Instagram : @crepita_solomiya Fermé dimanche et lundi mardi jeudi 11h /18 h vendredi samedi 11h /23h entrée libre"
+    },
+    {
+      "id": "myPopover7",
+      "title": "L'HIVER A LA PLAGE",
+      "category": "sportandleisure",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/L-hiver-a-la-plage.jpg?width=200",
+      "startDate": "2026-12-18",
+      "endDate": "2027-01-03",
+      "times": [],
+      "location": "LEUCATE",
+      "address": "Place Jacques Chirac, 11370, LEUCATE",
+      "description": "1ère édition : Patinoire, chalets gourmands et artisanaux, concerts, spectacles et animations pour toutes la famille Du 18 décembre 2026 au 3 janvier 2027, au coeur de Port Leucate, pendant les vacances de Noël : traditions de Noël, spectacles, musique et loisirs ! Regarder le programme :)"
+    },
+    {
+      "id": "myPopover8",
       "title": "VILLAGE DE NOEL",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Marche-de-Noel-feerique-a-Treilles-original-a3.jpg?width=200",
@@ -32,7 +117,7 @@
       "description": "Venez vivre la magie de Noel à Treilles Manèges gratuits pour les enfants Un Noel féerique des animations des moments à partager en famille Restauration sur place"
     },
     {
-      "id": "myPopover6",
+      "id": "myPopover9",
       "title": "FÉÉRIES DE L'OULIBO",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Visuel-Feeries-2026-LOULIBO.jpg?width=200",
@@ -44,56 +129,7 @@
       "description": "À l’approche des fêtes de fin d’année, la Coopérative oléicole l’Oulibo organise une nouvelle édition des Fééries de l’Oulibo, du 19 au 31 décembre 2026, à Bize-Minervois. À cette occasion, nous proposons un programme d’animations festives pour petits et grands, avec de nombreuses activités à partager en famille pendant les vacances de Noël. Au programme de cette édition : • Tous les jours : visites guidées avec chasse au trésor spéciale Noël, initiation à la dégustation des huiles d’olive nouvelles, jeux et animations en boutique, boîte aux lettres du Père Noël. • Mercredi 23 décembre : spectacle de magie et d’illusion avec Benjamin Lycan, ateliers créatifs parent-enfant, maquillage, jeux en bois et photobooth. • Mercredi 30 décembre : balade pédestre entre contes et légendes, spectacle « L’École des Rennes » de la compagnie des Loges le 30 décembre, ainsi que le goûter du Père Noël. • Mardi 22 décembre : Challenge Tapenade spécial Noël, et atelier pâtisserie parents-enfants, balade pédestre entre contes et légendes • Mardi 29 décembre : spectacle vivant « La Légende du Moulinier » et atelier pâtisserie parents-enfants, balade pédestre entre contes et légendes, Challenge Tapenade spécial Noël Tout au long de l'événement, les visiteurs pourront également profiter de notre boutique de producteurs et de quelques gourmandises de saison : chocolat chaud, vin chaud du Minervois et crêpes à l’huile d’olive. Ces Fééries sont l’occasion de proposer une sortie originale en famille pendant les vacances de Noël, à la découverte de notre coopérative et de l’univers de l’olivier."
     },
     {
-      "id": "myPopover8",
-      "title": "EXPOSITION BOUCHE D'OR MATHIEU RENAULT",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/bouche-d-or.jpg?width=200",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-24",
-      "times": [
-        "10:30",
-        "12:30",
-        "14:00",
-        "17:00"
-      ],
-      "location": "NARBONNE",
-      "address": "3 Place Roger Salengro, 11100, NARBONNE",
-      "description": "Basé à Montpellier, l’artiste autodidacte Mathieu Renault retravaille la matière qui jonche nos murs : les épaisseurs d’affiches accumulées dans la rue. Arrachage, « lacérage » puis recherches graphiques par le dessin et la peinture, lui permettent de révéler écrits, symboles, couleurs, et sens cachés dans des œuvres portant la diversité et la complexité du monde."
-    },
-    {
       "id": "myPopover10",
-      "title": "FÉÉRIES DE NOËL - PAUSE À RAZIMBAUD",
-      "category": "tradition",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2025.jpg?width=200",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-24",
-      "times": [
-        "10:30",
-        "12:30",
-        "14:00",
-        "17:00"
-      ],
-      "location": "NARBONNE",
-      "address": "30B Rue de l'Ancienne Porte Neuve, 11100, NARBONNE",
-      "description": "Pendant plusieurs semaines, le photographe Julien Vittecoq s’est immergé au coeur de Razimbaud. De ses rencontres avec les habitants, commerçants et associations est née une série de portraits photographiques visant à sublimer l’identité du quartier. Dans le prolongement de cette démarche, c’est la documentariste Alice Roy qui est allée à la rencontre des habitants afin de recueillir leurs histoires, à écouter au coeur de l’exposition."
-    },
-    {
-      "id": "myPopover14",
-      "title": "ROSACES VÉGÉTALES & TEXTILES D'ORIGINES NATURELLE",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/ROSACES-VEGETALES.jpg?width=200",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-24",
-      "times": [
-        "11:00",
-        "18:00"
-      ],
-      "location": "PEYRIAC-DE-MER",
-      "address": "16 bis Rue du Moulin, 11440, PEYRIAC-DE-MER",
-      "description": "Exposition du 12 au 28 décembre. Depuis avril ces pièces uniques ont représenté d'innombrables cueillettes, de longues procédures variées de teinture et fixation, des dizaines de mètres de fil de cuivre... et près de.... mille ligatures. Aquarelles, petites huiles, dessins... Reliquats tissages basse lice."
-    },
-    {
-      "id": "myPopover27",
       "title": "REGARDS INTÉRIEURS",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/ss-2.jpg?width=200",
@@ -110,37 +146,7 @@
       "description": "Exposition du 12 novembre au 30 janvier. \"Regards intérieurs\" de Siobhàn Sheehy"
     },
     {
-      "id": "myPopover28",
-      "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "14:00",
-        "17:00"
-      ],
-      "location": "NARBONNE",
-      "address": "16 Place de l'Hôtel de Ville, Salle des Consuls, 11100, NARBONNE",
-      "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
-    },
-    {
-      "id": "myPopover29",
-      "title": "FÉERIES DE NOËL - PALAIS DU JEU",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "14:00",
-        "17:00"
-      ],
-      "location": "NARBONNE",
-      "address": "16 Place de l'Hôtel de Ville, Salle des Consuls, 11100, NARBONNE",
-      "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
-    },
-    {
-      "id": "myPopover30",
+      "id": "myPopover11",
       "title": "FÉERIES DE NOËL - PATINOIRE",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -155,120 +161,7 @@
       "description": "Venez glisser, rire et profiter de bons moments en famille ou entre amis!"
     },
     {
-      "id": "myPopover31",
-      "title": "FÉERIES DE NOËL - MARCHÉ DE NOËL",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "11:00",
-        "20:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la République, 11100, NARBONNE",
-      "description": "De nombreuses gourmandises et surprises à découvrir : décoration de Noël, santons de Provence, arts de la fête, fabrications artisanales, vin chaud, produit du terroir. Fin des ventes d'alcool à 19h"
-    },
-    {
-      "id": "myPopover32",
-      "title": "MAGIC NOËL",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Magic-NOEL-2.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "16:00"
-      ],
-      "location": "FLEURY",
-      "address": "Place Jean Moulin, 11560, FLEURY",
-      "description": "Magic Noël à Fleury ! 16h : Stand de maquillage gratuit... 16h30 : Défilé de mascottes 17h30 : Indigo Gospel 18h : Arrivée du père Noël Chalets gourmands : écailler MARINO, chocolatier Jean-Luc PARRA, Bar Le Pérignan, restaurateurs (d'Ici et d'Ailleurs, Le Petit Gourmand) et association (l'Olympique de Fleury), bières artisanale La Couveuse, vignerons de la commune"
-    },
-    {
-      "id": "myPopover34",
-      "title": "FÉERIES DE NOËL - BALADE ARCHITECTURALE EN QUARTIER DE CITÉ",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "11:00"
-      ],
-      "location": "NARBONNE",
-      "address": "11100, NARBONNE",
-      "description": "Avec un guide conférencier, flânez dans le quartier de Cité et découvrez plus de 2000 ans d'histoire, au travers des monuments et vestiges qui constituent l'âme de Narbonne!"
-    },
-    {
-      "id": "myPopover35",
-      "title": "NARBO VIA AU BOUT DES DOIGTS !",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/narboVia-2021--cr-Amelie-Firmin--1-.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "14:00",
-        "16:00"
-      ],
-      "location": "NARBONNE",
-      "address": "2 Avenue André Mècle, 11100, NARBONNE",
-      "description": "Au coeur des collections et accompagnés par les médiateurs-trices, explorez la galerie tactile mobile et touchez certaines copies d’oeuvres pour mieux les « voir ». La galerie tactile a bénéficié d’un mécénat des Lions Club Philia et Via Domitia."
-    },
-    {
-      "id": "myPopover36",
-      "title": "SUR LES PAS DE MERCURE",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/narboVia-2021--cr-Amelie-Firmin--1-.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "11:30"
-      ],
-      "location": "NARBONNE",
-      "address": "2 Avenue André Mècle, 11100, NARBONNE",
-      "description": "Le temps d’un court récit, vous êtes invités sur les pas de Mercure, messager des dieux, protecteur des voyageurs, des commerçants et des voleurs… Écoutez donc sa légende pour découvrir ce dieu prodige, farceur et ingénieux !"
-    },
-    {
-      "id": "myPopover37",
-      "title": "FÉÉRIES DE NOËL 2026",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/NOEL-COURSAN-.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [],
-      "location": "COURSAN",
-      "address": "Place Tailhades, Espace Sainte Marie, 11110, COURSAN",
-      "description": "La magie de Noël s'apprête à envahir Coursan ! Trois jours de festivités, de surprises et de moments à partager en famille… avec un GRAND FEU D'ARTIFICE pour illuminer le réveillon de Noël ! 𝗩𝗘𝗡𝗗𝗥𝗘𝗗𝗜 𝟭𝟴 𝗗𝗘́𝗖𝗘𝗠𝗕𝗥𝗘 Église Notre-Dame de la Rominguère Dès 20h30, plongez dans l'ambiance des fêtes avec le concert de Noël de l'Harmonie Républicaine ! 𝗦𝗔𝗠𝗘𝗗𝗜 𝟭𝟵 𝗗𝗘́𝗖𝗘𝗠𝗕𝗥𝗘 Place Tailhades, dès 10h Une journée magique pour petits et grands ! Balades à poneys et ferme pédagogique Ateliers créatifs Sculpture sur bois Escape Game et mur d'escalade Concours du plus beau gâteau à 15h Magnifique concert de Gospel à 17h30 𝗝𝗘𝗨𝗗𝗜 𝟮𝟰 𝗗𝗘́𝗖𝗘𝗠𝗕𝗥𝗘 : 𝗨𝗡 𝗥𝗘́𝗩𝗘𝗜𝗟𝗟𝗢𝗡 𝗙𝗘́𝗘𝗥𝗜𝗤𝗨𝗘 ! Et si on commençait le réveillon de Noël tous ensemble, la tête dans les étoiles ? 16h : Grand loto des enfants à la Salle Polyvalente ! De nombreux lots à gagner pour les plus jeunes ! 18h : LE GRAND FEU D'ARTIFICE DE NOËL ! Espace Sainte-Marie, à proximité de la Salle Polyvalente Le ciel de Coursan va s'embraser de mille couleurs pour un spectacle magique à vivre en famille ! Un rendez-vous à ne surtout pas manquer ! 🤩✨ ET CE N'EST PAS FINI ! Juste après le feu d'artifice, le Père Noël fera son arrivée en calèche, accompagné de ses lutins, avant de retrouver les enfants à la Salle Polyvalente pour une distribution de bonbons, des photos souvenirs et un apéritif convivial ! Trois jours pour rêver, s'émerveiller et partager ensemble la magie de Noël à Coursan ! Et n'oubliez pas : la boîte aux lettres du Père Noël vous attend sur la place Tailhades ! Animations gratuites et ouvertes à tous !"
-    },
-    {
-      "id": "myPopover38",
-      "title": "LE GRAND FEU D'ARTIFICE DE NOËL !",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/FEU-D-ARTIFICE-COURSAN-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "16:00"
-      ],
-      "location": "COURSAN",
-      "address": "88 Avenue Jean Jaurès, 11110, COURSAN",
-      "description": "𝗝𝗘𝗨𝗗𝗜 𝟮𝟰 𝗗𝗘́𝗖𝗘𝗠𝗕𝗥𝗘 : 𝗨𝗡 𝗥𝗘́𝗩𝗘𝗜𝗟𝗟𝗢𝗡 𝗙𝗘́𝗘𝗥𝗜𝗤𝗨𝗘 ! Et si on commençait le réveillon de Noël tous ensemble, la tête dans les étoiles ? 16h : Grand loto des enfants à la Salle Polyvalente ! De nombreux lots à gagner pour les plus jeunes ! 18h : LE GRAND FEU D'ARTIFICE DE NOËL ! Espace Sainte-Marie, à proximité de la Salle Polyvalente Le ciel de Coursan va s'embraser de mille couleurs pour un spectacle magique à vivre en famille ! Un rendez-vous à ne surtout pas manquer ! ET CE N'EST PAS FINI ! Juste après le feu d'artifice, le Père Noël fera son arrivée en calèche, accompagné de ses lutins, avant de retrouver les enfants à la Salle Polyvalente pour une distribution de bonbons, des photos souvenirs et un apéritif convivial !"
-    },
-    {
-      "id": "myPopover39",
-      "title": "PARENTHÈSE ARTISTIQUE ET VIN CHAUD À SAINT-PIERRE-LA-MER",
-      "category": "culture",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/parenthese-artistique.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "09:00",
-        "13:00"
-      ],
-      "location": "FLEURY",
-      "address": "Place des Vergnettes, 11560, FLEURY",
-      "description": "Parenthèse artistique et vin chaud à Saint-Pierre-la-Mer À l’occasion de la rencontre conviviale autour du vin chaud organisée par le comité de quartier de Saint-Pierre-la-Mer, Lagune vous invite à découvrir quelques propositions artistiques dans la salle d’exposition. Un moment chaleureux et convivial pour profiter d’une pause artistique et se réchauffer dans l’ambiance parfumée des épices de Noël !"
-    },
-    {
-      "id": "myPopover40",
+      "id": "myPopover12",
       "title": "NOEL CHEZ TRATTORIA UN ANKA",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/REPAS-NOEL--2.jpg?width=200",
@@ -280,137 +173,7 @@
       "description": "Pour vos repas de Fêtes Menus de Noël à la Trattoria Un Anka à Port Leucate Pour les Fêtes, 2 menus spécialement préparés pour l'occasion, à 82 € par personne, coupe de champagne comprise ! Noël : servi 24 décembre au soir et 25 décembre à midi."
     },
     {
-      "id": "myPopover41",
-      "title": "LUMIÈRES D'AFRIQUE",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "17:30",
-        "20:00"
-      ],
-      "location": "SIGEAN",
-      "address": "19 Chemin Hameau du Lac, 11130, SIGEAN",
-      "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
-    },
-    {
-      "id": "myPopover42",
-      "title": "FÉERIES DE NOËL - STUDIO PHOTO DU PÈRE NOËL",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "10:00",
-        "16:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la Madeleine, Passage de l'Ancre, 11100, NARBONNE",
-      "description": "Cour de la Madeleine, passage de l'Ancre du Palais-Musée Venez rencontrer le Père Noël dans son studio et profitez d'un moment privilégié pour prendre une jolie photo souvenir en famille!"
-    },
-    {
-      "id": "myPopover43",
-      "title": "FÉÉRIES DE NOËL - LES MASCOTTES EN FÊTE",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "15:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la République, 11100, NARBONNE",
-      "description": "Les Mascottes en Fête, animation de rue. Partagez des moments de tendresse, câlins et photos avec de géantes peluches au cœur des rues commerçantes."
-    },
-    {
-      "id": "myPopover45",
-      "title": "FÉERIES DE NOËL - SIGUE A OLIVIA EN SU FOOD TOUR",
-      "category": "trade",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "10:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Centre Historique, 11100, NARBONNE",
-      "description": "Sigue a Olivia en su Food Tour Balade gourmande en espagnol Sigue a Olivia en un food tour en español por el centro histórico de Narbona y su mercado: un viaje sabroso en el tiempo con anécdotas y degustaciones de los productos típicos de nuestra región. Amigos gourmets, ino esperen más y vengan a probarlo! Adultos: 15 € | Niños (6-12): 10 € Inscription sur le site et à l'accueil de l'Office de Tourisme"
-    },
-    {
-      "id": "myPopover46",
-      "title": "FÉERIES DE NOËL - LES MANÈGES ENCHANTÉS",
-      "category": "sportandleisure",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "11:00",
-        "20:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours Mirabeau, Parvis des Halles, 11100, NARBONNE",
-      "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
-    },
-    {
-      "id": "myPopover47",
-      "title": "FÉERIES DE NOËL - CONCERT KATHY BOYER & BROTHERS HOOD",
-      "category": "tradition",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "15:30"
-      ],
-      "location": "NARBONNE",
-      "address": "11100, NARBONNE",
-      "description": "une musique Soul Blues, Gospel, infusées de vibrants et entrainants chants de Noël!"
-    },
-    {
-      "id": "myPopover48",
-      "title": "FÉERIES DE NOËL - L'ARRIVÉE MAGIQUE DU PÈRE NOËL",
-      "category": "tradition",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "17:30"
-      ],
-      "location": "NARBONNE",
-      "address": "11100, NARBONNE",
-      "description": "Un vent de magie va souffler sur la ville. ..Un souffle polaire annonce sa venue. Soyez prët..il arrive!"
-    },
-    {
-      "id": "myPopover49",
-      "title": "MARCHÉ DE PLEIN VENT",
-      "category": "animation",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-PLEIN-VENT.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "07:00",
-        "13:00"
-      ],
-      "location": "NARBONNE",
-      "address": "Cours de la République et Cours Mirabeau, 11100, NARBONNE",
-      "description": "Marché de plein vent tous produits en cœur de ville, le long du canal de la Robine. Lors d’événements majeurs ayant lieu sur le Cours Mirabeau et le Cours de la République, le marché est déplacé sur les quais Victor Hugo et Vallière."
-    },
-    {
-      "id": "myPopover50",
-      "title": "REVEILLON DE NOEL AU BISTROT DES AMIS",
-      "category": "animation",
-      "image": "https://cdt11.media.tourinsoft.eu/upload/noel-ROQUEFORT.jpg?width=200",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "times": [
-        "19:00"
-      ],
-      "location": "ROQUEFORT-DES-CORBIERES",
-      "address": "11540, ROQUEFORT-DES-CORBIERES",
-      "description": "Ne restez pas seul pour Noel le bistrot des amis vous accueille dans l'esprit de Noel Formule auberge espagnole convivialité partage chacun apporte quelque chose a manger Apéritif et dessert offerts Inscription obligatoire avant le 18/12 Places limitées"
-    },
-    {
-      "id": "myPopover51",
+      "id": "myPopover13",
       "title": "FÉERIES DE NOËL - MARCHÉ DE NOËL",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -425,7 +188,7 @@
       "description": "De nombreuses gourmandises et surprises à découvrir : décoration de Noël, santons de Provence, arts de la fête, fabrications artisanales, vin chaud, produit du terroir. Fin des ventes d'alcool à 19h"
     },
     {
-      "id": "myPopover52",
+      "id": "myPopover14",
       "title": "POISSONNIER SUR LA PLACE DU MARCHÉ",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/VENTE-POISSONS.jpg?width=200",
@@ -440,7 +203,7 @@
       "description": "Du poisson frais chaque semaine à La Palme ! Dans le cadre de sa volonté de dynamiser le village, la ville de La Palme agit pour développer les commerces de proximité, soutenir les professionnels et faciliter le quotidien des habitants. C’est dans cet esprit qu’une nouvelle offre s’installe au cœur du village à partir du 15 mai 2026, tous les vendredis, retrouvez la poissonnerie Septimanie by Rico sur la Place du 18 Juin 1940 (Près de la Salle des fête Jean Moulin. Accès principal depuis l'avenue de la Mer), de 8h30 à 10h. Venez profiter d’une sélection de poissons et fruits de mer frais : dorade royale, bar sauvage, moules, crevettes… * Produits frais * Qualité garantie * Service de proximité À travers cette initiative, la commune affirme son engagement pour : * faire vivre le cœur de village toute l’année * encourager les circuits courts et la consommation locale * renforcer le lien entre habitants et commerçants Une action concrète pour un village plus vivant, plus pratique et toujours plus attractif"
     },
     {
-      "id": "myPopover53",
+      "id": "myPopover15",
       "title": "NOEL AU TEMPICO",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/REPAS-NOEL-.jpg?width=200",
@@ -452,7 +215,7 @@
       "description": "Menu de Noël au Tempico à Port Leucate Menu à partir de 49 € par personne Réservation au 07 62 69 24 88"
     },
     {
-      "id": "myPopover54",
+      "id": "myPopover16",
       "title": "LUMIÈRES D'AFRIQUE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
@@ -467,7 +230,7 @@
       "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
     },
     {
-      "id": "myPopover55",
+      "id": "myPopover17",
       "title": "FÉERIES DE NOËL - LES MANÈGES ENCHANTÉS",
       "category": "sportandleisure",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -482,7 +245,7 @@
       "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
     },
     {
-      "id": "myPopover56",
+      "id": "myPopover18",
       "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -497,7 +260,7 @@
       "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
     },
     {
-      "id": "myPopover57",
+      "id": "myPopover19",
       "title": "FÉERIES DE NOËL - PATINOIRE",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -512,7 +275,7 @@
       "description": "Venez glisser, rire et profiter de bons moments en famille ou entre amis!"
     },
     {
-      "id": "myPopover58",
+      "id": "myPopover20",
       "title": "FÉERIES DE NOËL - MARCHÉ DE NOËL",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -527,7 +290,7 @@
       "description": "De nombreuses gourmandises et surprises à découvrir : décoration de Noël, santons de Provence, arts de la fête, fabrications artisanales, vin chaud, produit du terroir. Les chalets de restauration jusqu'à minuit. Fin des ventes d'alcool à 23h"
     },
     {
-      "id": "myPopover59",
+      "id": "myPopover21",
       "title": "FÉERIES DE NOËL - PALAIS DU JEU",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -542,7 +305,7 @@
       "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
     },
     {
-      "id": "myPopover60",
+      "id": "myPopover22",
       "title": "EXPOSITION BOUCHE D'OR MATHIEU RENAULT",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/bouche-d-or.jpg?width=200",
@@ -559,7 +322,7 @@
       "description": "Basé à Montpellier, l’artiste autodidacte Mathieu Renault retravaille la matière qui jonche nos murs : les épaisseurs d’affiches accumulées dans la rue. Arrachage, « lacérage » puis recherches graphiques par le dessin et la peinture, lui permettent de révéler écrits, symboles, couleurs, et sens cachés dans des œuvres portant la diversité et la complexité du monde."
     },
     {
-      "id": "myPopover61",
+      "id": "myPopover23",
       "title": "NARBODÉFI - DÉFI BESTIAIRE",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/narboVia-2021--cr-Amelie-Firmin--1-.jpg?width=200",
@@ -573,7 +336,7 @@
       "description": "Quels animaux se cachent dans les collections et pourquoi sont-ils là ? Repérez les animaux à poils, à plumes, à écailles et même les créatures fantastiques représentés sur les bas-reliefs, fresques, mosaïques et petits objets."
     },
     {
-      "id": "myPopover62",
+      "id": "myPopover24",
       "title": "ROSACES VÉGÉTALES & TEXTILES D'ORIGINES NATURELLE",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/ROSACES-VEGETALES.jpg?width=200",
@@ -588,7 +351,7 @@
       "description": "Exposition du 12 au 28 décembre. Depuis avril ces pièces uniques ont représenté d'innombrables cueillettes, de longues procédures variées de teinture et fixation, des dizaines de mètres de fil de cuivre... et près de.... mille ligatures. Aquarelles, petites huiles, dessins... Reliquats tissages basse lice."
     },
     {
-      "id": "myPopover63",
+      "id": "myPopover25",
       "title": "DISCOVER THE MAGIC OF CHRISTMAS IN NARBONNE",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Narbonne-au-coeur-de-la-magie-de-noel-2.jpg?width=200",
@@ -603,7 +366,7 @@
       "description": "For the festive season, tour guide Christelle Monnier invites you to discover her brand-new guided tour: “Narbonne, at the Heart of Christmas Magic.” Enjoy a one-hour walk through the beautifully illuminated streets of Narbonne, discovering the history, legends and Christmas traditions that make this time of year so special. A family-friendly experience, available in both French and English, with separate time slots for each language. Booking required."
     },
     {
-      "id": "myPopover64",
+      "id": "myPopover26",
       "title": "MARCHÉ TRADITIONNEL EN PLEIN COEUR DE LEUCATE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Marche-leucate-.jpg?width=200",
@@ -618,7 +381,7 @@
       "description": "Marché traditionnel en plein cœur de Leucate Village Les stands s'étirent au pied de l'Eglise et sur la Place de la République. Toute l'année l'occasion de rencontrer les producteurs locaux et de faire le plein de fruits et légumes frais, de poissons, de plats cuisinés. Pour se faire plaisir : bijoux, vêtements, artisanat... Toute l'année, les mardis et samedis."
     },
     {
-      "id": "myPopover65",
+      "id": "myPopover27",
       "title": "LUMIÈRES D'AFRIQUE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
@@ -633,7 +396,7 @@
       "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
     },
     {
-      "id": "myPopover66",
+      "id": "myPopover28",
       "title": "CONCOURS DE TAROT",
       "category": "sportandleisure",
       "image": "https://cdt11.media.tourinsoft.eu/upload/tarot-pln.jpg?width=200",
@@ -647,7 +410,7 @@
       "description": "Concours de tarot hebdomadaire les samedis à 14h organisé par le tarot club Nouvellois Renseignements et inscriptions : 06.95.31.98.28 ou 06.62.39.99.25"
     },
     {
-      "id": "myPopover67",
+      "id": "myPopover29",
       "title": "FÉERIES DE NOËL - LES MANÈGES ENCHANTÉS",
       "category": "sportandleisure",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -662,7 +425,7 @@
       "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
     },
     {
-      "id": "myPopover68",
+      "id": "myPopover30",
       "title": "FÉERIES DE NOËL - CONCERT MAD SOUND",
       "category": "tradition",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -676,7 +439,7 @@
       "description": "Concert en déambulation. Cinque artistes rétro au répertoire éclectique!"
     },
     {
-      "id": "myPopover70",
+      "id": "myPopover32",
       "title": "MARCHÉ BIO",
       "category": "animation",
       "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-BIO-4.jpg?width=200",
@@ -691,7 +454,7 @@
       "description": "\"Mettez du Bio dans votre assiette!\". Plus d'un français sur 4 consomme régulièrement des produits issus de l'agriculture biologique. Pourquoi pas vous ? Venez découvrir le marché Bio de Narbonne, tous les samedis matin !"
     },
     {
-      "id": "myPopover71",
+      "id": "myPopover33",
       "title": "MARCHÉ DE PLEIN VENT SAINT-JEAN SAINT-PIERRE",
       "category": "animation",
       "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-ST-JEAN-ST-PIERRE.jpg?width=200",
@@ -706,7 +469,7 @@
       "description": "Marché de plein vent (tous produits) dans le quartier de St-Jean-St-Pierre, sur le parking de la Maison des Services avenue de la Naïade, tous les samedis matin de 7h à 13h."
     },
     {
-      "id": "myPopover72",
+      "id": "myPopover34",
       "title": "MARCHÉ HEBDOMADAIRE",
       "category": "animation",
       "image": "https://cdt11.media.tourinsoft.eu/upload/marches-2023.jpg?width=200",
@@ -721,7 +484,7 @@
       "description": "Marché de plein vent traditionnel, tous les mercredis et samedis matins"
     },
     {
-      "id": "myPopover73",
+      "id": "myPopover35",
       "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -736,7 +499,7 @@
       "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
     },
     {
-      "id": "myPopover74",
+      "id": "myPopover36",
       "title": "NARBO VIA CÔTÉ COULISSES",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/narboVia-2021--cr-Amelie-Firmin--1-.jpg?width=200",
@@ -750,7 +513,7 @@
       "description": "Passez de l’autre côté du mur lapidaire et découvrez les coulisses de Narbo Via. Salles d’étude, ateliers de restauration, réserves… explorez les espaces habituellement fermés au public et plongez dans le quotidien du musée. À chaque visite, un objet exceptionnel sort des réserves pour vous être présenté."
     },
     {
-      "id": "myPopover75",
+      "id": "myPopover37",
       "title": "DANS SA MAISON UN GRAND CERF",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/narboVia-2021--cr-Amelie-Firmin--1-.jpg?width=200",
@@ -764,7 +527,7 @@
       "description": "VISITE DES BOUTS-D’CHOU La visite commence en musique avec la comptine « Dans sa maison un grand cerf », que parents et enfants reproduisent ensemble. Les tout-petits partent ensuite à la recherche du cerf et terminent leur aventure par une création pleine de couleurs : de l’empreinte des mains aux bois du grand cerf."
     },
     {
-      "id": "myPopover76",
+      "id": "myPopover38",
       "title": "NARBONNE AU CŒUR DE LA MAGIE DE NOËL",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Narbonne-au-coeur-de-la-magie-de-noel.jpg?width=200",
@@ -779,7 +542,7 @@
       "description": "À l’occasion des fêtes de fin d’année, la guide conférencière Christelle Monnier propose une visite guidée inédite : « Narbonne, au cœur de la magie de Noël ». Une promenade d’une heure à travers la ville illuminée, à la découverte de l’histoire, des légendes et des traditions de Noël. Réservation obligatoire."
     },
     {
-      "id": "myPopover77",
+      "id": "myPopover39",
       "title": "LUMIÈRES D'AFRIQUE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
@@ -794,7 +557,7 @@
       "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
     },
     {
-      "id": "myPopover78",
+      "id": "myPopover40",
       "title": "MARCHÉ DE PORT LEUCATE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Marche-leucate--2.jpg?width=200",
@@ -809,7 +572,7 @@
       "description": "Le long des quais et dans la Rue de la Vixiège toute l'année C'est le rendez-vous pour rencontrer les producteurs locaux et faire le plein de fruits et légumes frais, de poissons, de plats cuisinés. Pour se faire plaisir : bijoux, vêtements, artisanat... Toute l'année, les mercredis et dimanches"
     },
     {
-      "id": "myPopover79",
+      "id": "myPopover41",
       "title": "LOTO",
       "category": "sportandleisure",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Loto-Canva.jpg?width=200",
@@ -823,7 +586,7 @@
       "description": "Loto de l'Amicale entente EFSC XV 15h00, Salle des fêtes Fleury d'Aude"
     },
     {
-      "id": "myPopover81",
+      "id": "myPopover43",
       "title": "MARCHÉ DE PLEIN VENT",
       "category": "animation",
       "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-PLEIN-VENT.jpg?width=200",
@@ -838,7 +601,7 @@
       "description": "Marché de plein vent tous produits en cœur de ville, le long du canal de la Robine. Lors d’événements majeurs ayant lieu sur le Cours Mirabeau et le Cours de la République, le marché est déplacé sur les quais Victor Hugo et Vallière."
     },
     {
-      "id": "myPopover82",
+      "id": "myPopover44",
       "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -853,7 +616,7 @@
       "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
     },
     {
-      "id": "myPopover83",
+      "id": "myPopover45",
       "title": "LECTURE DE CONTE : NANA ET LES CLÉS DU BONHEUR",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/ECRAN-OT-conte-1280X720--1-.jpg?width=200",
@@ -867,7 +630,7 @@
       "description": "Lecture de conte par Dominique-Jeanne PERRIN Un voyage autour du monde à la découverte des 7 clés précieuses pour cultiver le bonheur."
     },
     {
-      "id": "myPopover84",
+      "id": "myPopover46",
       "title": "LUMIÈRES D'AFRIQUE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
@@ -882,7 +645,7 @@
       "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
     },
     {
-      "id": "myPopover85",
+      "id": "myPopover47",
       "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -897,7 +660,7 @@
       "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
     },
     {
-      "id": "myPopover86",
+      "id": "myPopover48",
       "title": "FÉÉRIES DE NOEL- L'ENSEMBLE MONUMENTAL PALAIS DES ARCHEVÊQUES ET CATHÉDRALE SAINT-JUST ET SAINT PASTEUR",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -911,7 +674,7 @@
       "description": "À la fois forteresse médiévale et résidence princière, le palais des Archevêques, d’origine médiévale, affiche plus de huit siècles d’histoire, et est associé à une des plus remarquables cathédrales gothiques du Midi de la France, abritant des trésors d’art sacré."
     },
     {
-      "id": "myPopover87",
+      "id": "myPopover49",
       "title": "EXPOSITION BOUCHE D'OR MATHIEU RENAULT",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/bouche-d-or.jpg?width=200",
@@ -928,7 +691,7 @@
       "description": "Basé à Montpellier, l’artiste autodidacte Mathieu Renault retravaille la matière qui jonche nos murs : les épaisseurs d’affiches accumulées dans la rue. Arrachage, « lacérage » puis recherches graphiques par le dessin et la peinture, lui permettent de révéler écrits, symboles, couleurs, et sens cachés dans des œuvres portant la diversité et la complexité du monde."
     },
     {
-      "id": "myPopover88",
+      "id": "myPopover50",
       "title": "\"ON NOUS PREND POUR DES CONS\" DE JEAN-PIERRE PÉLAEZ",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/prend-pour-cons.jpg?width=200",
@@ -942,7 +705,7 @@
       "description": "« C’est fou l’imagination qu’ont les hommes pour prendre les autres pour des cons !... » Sans jamais se prendre au sérieux et avec moult démonstrations plus hilarantes les unes que les autres, l’équipe du Théâtre de l’Entresort nous propose la reprise de : « On nous prend pour des cons ! » de Jean-Pierre Pelaez. Dans ce texte, l’auteur, illustre pourfendeur des idées reçues, y manie le verbe et la satire sociale avec un bonheur rare. Marketing téléphonique, arnaques télévisuelles, politiciens véreux, syndicalistes, psychiatres nombrilistes…, tout ce petit monde un peu trop sûr de lui passe à la moulinette pour finir dans un grand éclat de rire triomphant et salvateur. Un véritable pied de nez à la grisaille ambiante, et c’est vrai que par les temps qui courent… Des comédiens hors pairs, une énergie dingue : un spectacle anti-stress qui devrait être remboursé par la sécurité sociale ! … Et qui tombe vraiment bien en ces périodes de fêtes. Réservations : 04 68 75 02 73"
     },
     {
-      "id": "myPopover89",
+      "id": "myPopover51",
       "title": "MARCHÉ AUX FRIPES",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/FRIPES.jpg?width=200",
@@ -957,7 +720,7 @@
       "description": "À Narbonne, le marché aux fripes est un trésor caché pour les amateurs de vêtements d'occasion. Chaque week-end, les étals débordants de vêtements vintage, des chemises à fleurs aux vestes en cuir, attendent les chineurs en quête de trésors oubliés. Le marché est un endroit où les styles du passé rencontrent la créativité du présent, offrant une expérience de shopping inoubliable pour tous les amateurs de mode."
     },
     {
-      "id": "myPopover90",
+      "id": "myPopover52",
       "title": "MARCHÉ TRADITIONNEL EN PLEIN COEUR DE LEUCATE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Marche-leucate-.jpg?width=200",
@@ -972,7 +735,7 @@
       "description": "Marché traditionnel en plein cœur de Leucate Village Les stands s'étirent au pied de l'Eglise et sur la Place de la République. Toute l'année l'occasion de rencontrer les producteurs locaux et de faire le plein de fruits et légumes frais, de poissons, de plats cuisinés. Pour se faire plaisir : bijoux, vêtements, artisanat... Toute l'année, les mardis et samedis."
     },
     {
-      "id": "myPopover91",
+      "id": "myPopover53",
       "title": "LUMIÈRES D'AFRIQUE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
@@ -987,7 +750,7 @@
       "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
     },
     {
-      "id": "myPopover92",
+      "id": "myPopover54",
       "title": "FÉERIES DE NOËL - BALADE GOURMANDE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1001,7 +764,7 @@
       "description": "Balade gourmande : Visite guidée et dégustation, un voyage à travers l'histoire et ses saveurs! Lors de cette balade, vous dégusterez des produits emblématiques de la Côte du Midi. Tarif adulte: 15 € Tarif enfant (6-12 ans): 10 € Renseignements et réservation auprès de l'Office de Tourisme de la Côte du Midi."
     },
     {
-      "id": "myPopover93",
+      "id": "myPopover55",
       "title": "MARCHÉ AU BLÉ",
       "category": "animation",
       "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-PLACE-AU-BLE.jpg?width=200",
@@ -1015,7 +778,7 @@
       "description": "Marché de plein vent. Les commerçants locaux proposent leurs produits alimentaires."
     },
     {
-      "id": "myPopover94",
+      "id": "myPopover56",
       "title": "MARCHÉ DE PLEIN VENT RAZIMBAUD",
       "category": "animation",
       "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-RAZIMBAUD.jpg?width=200",
@@ -1030,7 +793,7 @@
       "description": "Marché de plein vent dans le quartier de Razimbaud, sur le parking du boulevard du Roussillon, tous les mardis matins de 7h à 13h (marché alimentaire et tous produits)."
     },
     {
-      "id": "myPopover95",
+      "id": "myPopover57",
       "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1045,7 +808,7 @@
       "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
     },
     {
-      "id": "myPopover96",
+      "id": "myPopover58",
       "title": "FÉERIES DE NOËL - PAYSAGE D’HIVER !",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1059,7 +822,7 @@
       "description": "Visite et atelier jeune public. Après une visite du parcours d’Art, place au collage pour créer un paysage d’hiver aussi poétique que surprenant, où se mêlent imagination, couleurs et papiers découpés. Avec l’artiste Cristina Calaras."
     },
     {
-      "id": "myPopover97",
+      "id": "myPopover59",
       "title": "ESCAPE GAME : MALHEUR À L'HORREUM !",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Galeries-souterraines-Horreum---A.Spani---Narbo-Via-2-2.jpg?width=200",
@@ -1074,7 +837,7 @@
       "description": "En 27 avant J-C, l’empereur Auguste, fils adoptif du grand et glorieux César, se rend à Narbonne. Mais la période est troublée : certains marchands et soldats de sa garde rapprochée complotent et veulent l’assassiner, comme César à Rome 17 ans plus tôt… Alors que vous alliez recevoir un titre honorifique de l’empereur en personne, vous êtes fait prisonnier dans les souterrains de l’Horreum et comprenez qu’Auguste est en grand danger. Une seule solution, s’évader et le prévenir au plus vite. Pour cela, il vous faudra relever les défis de l’Horreum, mais y arriverez-vous à temps ?"
     },
     {
-      "id": "myPopover98",
+      "id": "myPopover60",
       "title": "NARBONNE AU CŒUR DE LA MAGIE DE NOËL",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Narbonne-au-coeur-de-la-magie-de-noel.jpg?width=200",
@@ -1089,7 +852,7 @@
       "description": "À l’occasion des fêtes de fin d’année, la guide conférencière Christelle Monnier propose une visite guidée inédite : « Narbonne, au cœur de la magie de Noël ». Une promenade d’une heure à travers la ville illuminée, à la découverte de l’histoire, des légendes et des traditions de Noël. Réservation obligatoire."
     },
     {
-      "id": "myPopover99",
+      "id": "myPopover61",
       "title": "\"ON NOUS PREND POUR DES CONS\" DE JEAN-PIERRE PÉLAEZ",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/prend-pour-cons.jpg?width=200",
@@ -1103,7 +866,7 @@
       "description": "« C’est fou l’imagination qu’ont les hommes pour prendre les autres pour des cons !... » Sans jamais se prendre au sérieux et avec moult démonstrations plus hilarantes les unes que les autres, l’équipe du Théâtre de l’Entresort nous propose la reprise de : « On nous prend pour des cons ! » de Jean-Pierre Pelaez. Dans ce texte, l’auteur, illustre pourfendeur des idées reçues, y manie le verbe et la satire sociale avec un bonheur rare. Marketing téléphonique, arnaques télévisuelles, politiciens véreux, syndicalistes, psychiatres nombrilistes…, tout ce petit monde un peu trop sûr de lui passe à la moulinette pour finir dans un grand éclat de rire triomphant et salvateur. Un véritable pied de nez à la grisaille ambiante, et c’est vrai que par les temps qui courent… Des comédiens hors pairs, une énergie dingue : un spectacle anti-stress qui devrait être remboursé par la sécurité sociale ! … Et qui tombe vraiment bien en ces périodes de fêtes. Réservations : 04 68 75 02 73"
     },
     {
-      "id": "myPopover100",
+      "id": "myPopover62",
       "title": "LUMIÈRES D'AFRIQUE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
@@ -1118,7 +881,7 @@
       "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
     },
     {
-      "id": "myPopover101",
+      "id": "myPopover63",
       "title": "MARCHÉ DE PORT LEUCATE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Marche-leucate--2.jpg?width=200",
@@ -1133,7 +896,7 @@
       "description": "Le long des quais et dans la Rue de la Vixiège toute l'année C'est le rendez-vous pour rencontrer les producteurs locaux et faire le plein de fruits et légumes frais, de poissons, de plats cuisinés. Pour se faire plaisir : bijoux, vêtements, artisanat... Toute l'année, les mercredis et dimanches"
     },
     {
-      "id": "myPopover102",
+      "id": "myPopover64",
       "title": "FÉERIES DE NOËL - BALADE ARTISANALE DANS LE QUARTIER DE BOURG",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1147,7 +910,7 @@
       "description": "Balade artisanale dans le quartier de Bourg. Visite guidée artisanale, poussez les portes d'un Narbonne méconnu et découvrez le quartier du Bourg, berceau historique des artisans et des commerçants. Une visite vivante et authentique, au plus près de l'âme du quartier. 8€ par personne. Inscription sur le site et à l'accueil de l'Office de Tourisme"
     },
     {
-      "id": "myPopover103",
+      "id": "myPopover65",
       "title": "MARCHÉ HEBDOMADAIRE",
       "category": "animation",
       "image": "https://cdt11.media.tourinsoft.eu/upload/marches-2023.jpg?width=200",
@@ -1162,7 +925,7 @@
       "description": "Marché de plein vent traditionnel, tous les mercredis et samedis matins"
     },
     {
-      "id": "myPopover104",
+      "id": "myPopover66",
       "title": "REGARDS INTÉRIEURS",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/ss-2.jpg?width=200",
@@ -1179,7 +942,7 @@
       "description": "Exposition du 12 novembre au 30 janvier. \"Regards intérieurs\" de Siobhàn Sheehy"
     },
     {
-      "id": "myPopover105",
+      "id": "myPopover67",
       "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1194,7 +957,7 @@
       "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
     },
     {
-      "id": "myPopover106",
+      "id": "myPopover68",
       "title": "FÉERIES DE NOËL - PATINOIRE",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1209,7 +972,7 @@
       "description": "Venez glisser, rire et profiter de bons moments en famille ou entre amis!"
     },
     {
-      "id": "myPopover107",
+      "id": "myPopover69",
       "title": "FÉERIES DE NOËL - MARCHÉ DE NOËL",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1224,7 +987,7 @@
       "description": "De nombreuses gourmandises et surprises à découvrir : décoration de Noël, santons de Provence, arts de la fête, fabrications artisanales, vin chaud, produit du terroir. Fin des ventes d'alcool à 19h."
     },
     {
-      "id": "myPopover108",
+      "id": "myPopover70",
       "title": "FÉERIES DE NOËL - PALAIS DU JEU",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1239,7 +1002,7 @@
       "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
     },
     {
-      "id": "myPopover109",
+      "id": "myPopover71",
       "title": "FÉERIES DE NOËL - LES MARCHÉS D'AUTREFOIS À NARBONNE",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1253,7 +1016,7 @@
       "description": "De la cité au Bourg, un parcours sur les différents lieux de marché de la ville à travers les âges, qui prendra fin aux Halles afin d’évoquer les spécialités locales."
     },
     {
-      "id": "myPopover110",
+      "id": "myPopover72",
       "title": "\"ON NOUS PREND POUR DES CONS\" DE JEAN-PIERRE PÉLAEZ",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/prend-pour-cons.jpg?width=200",
@@ -1267,7 +1030,7 @@
       "description": "« C’est fou l’imagination qu’ont les hommes pour prendre les autres pour des cons !... » Sans jamais se prendre au sérieux et avec moult démonstrations plus hilarantes les unes que les autres, l’équipe du Théâtre de l’Entresort nous propose la reprise de : « On nous prend pour des cons ! » de Jean-Pierre Pelaez. Dans ce texte, l’auteur, illustre pourfendeur des idées reçues, y manie le verbe et la satire sociale avec un bonheur rare. Marketing téléphonique, arnaques télévisuelles, politiciens véreux, syndicalistes, psychiatres nombrilistes…, tout ce petit monde un peu trop sûr de lui passe à la moulinette pour finir dans un grand éclat de rire triomphant et salvateur. Un véritable pied de nez à la grisaille ambiante, et c’est vrai que par les temps qui courent… Des comédiens hors pairs, une énergie dingue : un spectacle anti-stress qui devrait être remboursé par la sécurité sociale ! … Et qui tombe vraiment bien en ces périodes de fêtes. Réservations : 04 68 75 02 73"
     },
     {
-      "id": "myPopover112",
+      "id": "myPopover74",
       "title": "RÉVEILLON DU NOUVEL AN",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/reveillon-jour-de-l-an-splm-3.jpg?width=200",
@@ -1279,7 +1042,7 @@
       "description": "Cette année, nos deux établissements, Chez Fabio et La Bouche Rit, réunissent leurs savoir-faire pour célébrer le réveillon du Nouvel An et vous proposer une soirée placée sous le signe de la gourmandise et de la fête. Pour l’occasion, nous vous avons préparé un menu spécial à 95 € par personne, accompagné d’une soirée animée avec DJ, danseuses de cabaret et soirée dansante. La soirée se déroulera au restaurant La Bouche Rit : 53 boulevard des Embruns 11560 Saint-Pierre-la-Mer. Les places étant limitées, pensez à réserver dès maintenant ! Les réservations sont obligatoires et devront être effectuées avant le 10 décembre. Lors de votre réservation, merci de nous préciser votre choix de plat : poisson ou viande. Réservations : 06 19 28 02 46 06 68 84 68 61 Nous avons hâte de partager cette belle soirée avec vous et de commencer la nouvelle année à vos côtés !"
     },
     {
-      "id": "myPopover113",
+      "id": "myPopover75",
       "title": "REVEILLON RESTAURANT BAR MUSICAL LE SPOT",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/reveillon--2.jpg?width=200",
@@ -1293,7 +1056,7 @@
       "description": "Soirée de Réveillon magique et musicale à Leucate Village Vivez une soirée festive jusqu'à 4h du matin Réservation au 07 69 61 96 36"
     },
     {
-      "id": "myPopover114",
+      "id": "myPopover76",
       "title": "LUMIÈRES D'AFRIQUE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
@@ -1308,7 +1071,7 @@
       "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
     },
     {
-      "id": "myPopover115",
+      "id": "myPopover77",
       "title": "FÉERIES DE NOËL - SIGUE A OLIVIA EN SU FOOD TOUR",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1322,7 +1085,7 @@
       "description": "Sigue a Olivia en su Food Tour Balade gourmande en espagnol Sigue a Olivia en un food tour en español por el centro histórico de Narbona y su mercado: un viaje sabroso en el tiempo con anécdotas y degustaciones de los productos típicos de nuestra región. Amigos gourmets, ino esperen más y vengan a probarlo! Adultos: 15 € | Niños (6-12): 10 € Inscription sur le site et à l'accueil de l'Office de Tourisme"
     },
     {
-      "id": "myPopover116",
+      "id": "myPopover78",
       "title": "REVEILLON AU RESTAURANT LA CLOSERIE",
       "category": "sportandleisure",
       "image": "https://cdt11.media.tourinsoft.eu/upload/reveillon-.jpg?width=200",
@@ -1336,7 +1099,7 @@
       "description": "Le Restaurant La Closerie à Leucate Village vous propose un menu spécial Réveillon du nouvel an ! Venez fêter le réveillon du 31 décembre à la Closerie à Leucate Village, Menu 90€ par personne Sur réservation"
     },
     {
-      "id": "myPopover117",
+      "id": "myPopover79",
       "title": "FÉERIES DE NOËL - LES MANÈGES ENCHANTÉS",
       "category": "sportandleisure",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1351,7 +1114,7 @@
       "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
     },
     {
-      "id": "myPopover118",
+      "id": "myPopover80",
       "title": "FEU D'ARTIFICE",
       "category": "sportandleisure",
       "image": "https://cdt11.media.tourinsoft.eu/upload/L-hiver-a-la-plage-2-2.jpg?width=200",
@@ -1365,7 +1128,7 @@
       "description": "Soirée du Nouvel An animée par Cloclo et ses 3 danseuses et DJ Andy Casal. Aux commandes des platines pour la soirée du Nouvel An, DJ Andy Casal accompagne les festivités avec une sélection de morceaux rythmés. Sa programmation musicale ponctue les différents temps forts de la soirée et invite le public à célébrer ensemble le passage à la nouvelle année. À 00H00 Feu d'artifice !"
     },
     {
-      "id": "myPopover119",
+      "id": "myPopover81",
       "title": "FÉERIES DE NOËL - MACADAM MUSIC DÉAMBULATION MUSICALE DISCO",
       "category": "tradition",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1380,7 +1143,7 @@
       "description": "Déambulation musicale Disco. Le parfait préambule festif à votre soirée de Réveillon !"
     },
     {
-      "id": "myPopover120",
+      "id": "myPopover82",
       "title": "MARCHÉ DE PLEIN VENT",
       "category": "animation",
       "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-PLEIN-VENT.jpg?width=200",
@@ -1395,7 +1158,7 @@
       "description": "Marché de plein vent tous produits en cœur de ville, le long du canal de la Robine. Lors d’événements majeurs ayant lieu sur le Cours Mirabeau et le Cours de la République, le marché est déplacé sur les quais Victor Hugo et Vallière."
     },
     {
-      "id": "myPopover121",
+      "id": "myPopover83",
       "title": "FÉÉRIES DE NOËL - MARCHÉ DE NOËL",
       "category": "culture",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1410,7 +1173,7 @@
       "description": "De nombreuses gourmandises et surprises à découvrir : décoration de Noël, santons de Provence, arts de la fête, fabrications artisanales, vin chaud, produit du terroir. Fin des ventes d'alcool à 19h."
     },
     {
-      "id": "myPopover122",
+      "id": "myPopover84",
       "title": "LUMIÈRES D'AFRIQUE",
       "category": "trade",
       "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
@@ -1425,7 +1188,7 @@
       "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
     },
     {
-      "id": "myPopover123",
+      "id": "myPopover85",
       "title": "BAIN DES GIVRES",
       "category": "sportandleisure",
       "image": "https://cdt11.media.tourinsoft.eu/upload/BAIN-DES-GIVRES-du-1er-janvier.jpg?width=200",
@@ -1439,7 +1202,7 @@
       "description": "1Er bain de l'année 2027 Rendez vous à 11h sur le parking du casino venez déguisés !!!!!"
     },
     {
-      "id": "myPopover124",
+      "id": "myPopover86",
       "title": "FÉÉRIES DE NOËL - LES MANÈGES ENCHANTÉS",
       "category": "sportandleisure",
       "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
@@ -1452,6 +1215,290 @@
       "location": "NARBONNE",
       "address": "Cours Mirabeau, Parvis des Halles, 11100, NARBONNE",
       "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
+    },
+    {
+      "id": "myPopover87",
+      "title": "FÉÉRIES DE NOËL - PATINOIRE",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "times": [
+        "11:00",
+        "23:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours de la République, 11100, NARBONNE",
+      "description": "Venez glisser, rire et profiter de bons moments en famille ou entre amis!"
+    },
+    {
+      "id": "myPopover88",
+      "title": "FÉÉRIES DE NOËL - MARCHÉ DE NOËL",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "times": [
+        "11:00",
+        "21:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours de la République, 11100, NARBONNE",
+      "description": "De nombreuses gourmandises et surprises à découvrir : décoration de Noël, santons de Provence, arts de la fête, fabrications artisanales, vin chaud, produit du terroir. Les chalets de restauration jusqu'à minuit. Fin des ventes d'alcool à 23h."
+    },
+    {
+      "id": "myPopover89",
+      "title": "FÉÉRIES DE NOËL - PALAIS DU JEU",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "times": [
+        "14:00",
+        "18:00"
+      ],
+      "location": "NARBONNE",
+      "address": "16 Place de l'Hôtel de Ville, Salle des Consuls, 11100, NARBONNE",
+      "description": "Les ludothèques de la ville vous donnent rendez-vous au Palais du Jeu ! Découvrez un espace convivial où petits et grands partageront le plaisir de jouer ensemble."
+    },
+    {
+      "id": "myPopover90",
+      "title": "EXPOSITION BOUCHE D'OR MATHIEU RENAULT",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/bouche-d-or.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "times": [
+        "10:30",
+        "12:30",
+        "14:00",
+        "17:00"
+      ],
+      "location": "NARBONNE",
+      "address": "3 Place Roger Salengro, 11100, NARBONNE",
+      "description": "Basé à Montpellier, l’artiste autodidacte Mathieu Renault retravaille la matière qui jonche nos murs : les épaisseurs d’affiches accumulées dans la rue. Arrachage, « lacérage » puis recherches graphiques par le dessin et la peinture, lui permettent de révéler écrits, symboles, couleurs, et sens cachés dans des œuvres portant la diversité et la complexité du monde."
+    },
+    {
+      "id": "myPopover91",
+      "title": "DISCOVER THE MAGIC OF CHRISTMAS IN NARBONNE",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Narbonne-au-coeur-de-la-magie-de-noel-2.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "times": [
+        "17:30",
+        "18:30"
+      ],
+      "location": "NARBONNE",
+      "address": "1 Cours Mirabeau, 11100, NARBONNE",
+      "description": "For the festive season, tour guide Christelle Monnier invites you to discover her brand-new guided tour: “Narbonne, at the Heart of Christmas Magic.” Enjoy a one-hour walk through the beautifully illuminated streets of Narbonne, discovering the history, legends and Christmas traditions that make this time of year so special. A family-friendly experience, available in both French and English, with separate time slots for each language. Booking required."
+    },
+    {
+      "id": "myPopover92",
+      "title": "MARCHÉ TRADITIONNEL EN PLEIN COEUR DE LEUCATE",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Marche-leucate-.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "times": [
+        "08:00",
+        "13:00"
+      ],
+      "location": "LEUCATE",
+      "address": "11370, LEUCATE",
+      "description": "Marché traditionnel en plein cœur de Leucate Village Les stands s'étirent au pied de l'Eglise et sur la Place de la République. Toute l'année l'occasion de rencontrer les producteurs locaux et de faire le plein de fruits et légumes frais, de poissons, de plats cuisinés. Pour se faire plaisir : bijoux, vêtements, artisanat... Toute l'année, les mardis et samedis."
+    },
+    {
+      "id": "myPopover93",
+      "title": "LUMIÈRES D'AFRIQUE",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "times": [
+        "17:30",
+        "20:00"
+      ],
+      "location": "SIGEAN",
+      "address": "19 Chemin Hameau du Lac, 11130, SIGEAN",
+      "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
+    },
+    {
+      "id": "myPopover94",
+      "title": "FÉÉRIES DE NOËL - LES MANÈGES ENCHANTÉS",
+      "category": "sportandleisure",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "times": [
+        "11:00",
+        "23:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours Mirabeau, Parvis des Halles, 11100, NARBONNE",
+      "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
+    },
+    {
+      "id": "myPopover95",
+      "title": "FÉERIES DE NOËL - ESPÈCE DE FANFARE DÉAMBULATION MUSICALE",
+      "category": "tradition",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "times": [
+        "15:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours de la République, 11100, NARBONNE",
+      "description": "Munis de leurs cuivres, percussions, banjo, accordéon, harmonica et porte-voix, 6 musiciens complices distillent leurs reprises Rock, Funk et R’n’B dans un esprit festif décalé et fédérateur. Ça va faire du bruit !"
+    },
+    {
+      "id": "myPopover97",
+      "title": "MARCHÉ BIO",
+      "category": "animation",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-BIO-4.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "times": [
+        "07:00",
+        "13:00"
+      ],
+      "location": "NARBONNE",
+      "address": "11100, NARBONNE",
+      "description": "\"Mettez du Bio dans votre assiette!\". Plus d'un français sur 4 consomme régulièrement des produits issus de l'agriculture biologique. Pourquoi pas vous ? Venez découvrir le marché Bio de Narbonne, tous les samedis matin !"
+    },
+    {
+      "id": "myPopover98",
+      "title": "MARCHÉ DE PLEIN VENT SAINT-JEAN SAINT-PIERRE",
+      "category": "animation",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-ST-JEAN-ST-PIERRE.jpg?width=200",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "times": [
+        "07:00",
+        "13:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Avenue de la Naïade, Parking de la Maison des Services, 11100, NARBONNE",
+      "description": "Marché de plein vent (tous produits) dans le quartier de St-Jean-St-Pierre, sur le parking de la Maison des Services avenue de la Naïade, tous les samedis matin de 7h à 13h."
+    },
+    {
+      "id": "myPopover99",
+      "title": "FÉÉRIES DE NOËL - PATINOIRE",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "times": [
+        "11:00",
+        "21:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours de la République, 11100, NARBONNE",
+      "description": "Venez glisser, rire et profiter de bons moments en famille ou entre amis!"
+    },
+    {
+      "id": "myPopover100",
+      "title": "FÉÉRIES DE NOËL - MARCHÉ DE NOËL",
+      "category": "culture",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "times": [
+        "11:00",
+        "20:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours de la République, 11100, NARBONNE",
+      "description": "De nombreuses gourmandises et surprises à découvrir : décoration de Noël, santons de Provence, arts de la fête, fabrications artisanales, vin chaud, produit du terroir. Fin des ventes d'alcool à 19h."
+    },
+    {
+      "id": "myPopover101",
+      "title": "LUMIÈRES D'AFRIQUE",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/sigean-2026-lumieres-afrique-reserve-africaine.jpg?width=200",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "times": [
+        "17:30",
+        "20:00"
+      ],
+      "location": "SIGEAN",
+      "address": "19 Chemin Hameau du Lac, 11130, SIGEAN",
+      "description": "3ème édition \"Lumières d'Afrique\", à la tombée de la nuit, des centaines de lanternes illuminent les allées de la Réserve et vous immergent dans la beauté de la faune et de la flore africaine. Achat en ligne obligatoire!"
+    },
+    {
+      "id": "myPopover102",
+      "title": "MARCHÉ DE PORT LEUCATE",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Marche-leucate--2.jpg?width=200",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "times": [
+        "08:00",
+        "13:00"
+      ],
+      "location": "LEUCATE",
+      "address": "11370, LEUCATE",
+      "description": "Le long des quais et dans la Rue de la Vixiège toute l'année C'est le rendez-vous pour rencontrer les producteurs locaux et faire le plein de fruits et légumes frais, de poissons, de plats cuisinés. Pour se faire plaisir : bijoux, vêtements, artisanat... Toute l'année, les mercredis et dimanches"
+    },
+    {
+      "id": "myPopover103",
+      "title": "FÉERIES DE NOËL - L'AFFAIRE DU BIJOU DISPARU",
+      "category": "trade",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "times": [
+        "10:30"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours de la République, 11100, NARBONNE",
+      "description": "L'affaire du bijou disparu : Enquête sous forme de jeu. Enquête en autonomie au PalaisMusée des Archevêques. Livret d'enquête fourni inclus avec le billet d'entrée Pass Monumentale Narbonne ou Pass Musée Narbonne."
+    },
+    {
+      "id": "myPopover105",
+      "title": "FÉÉRIES DE NOËL - LES MANÈGES ENCHANTÉS",
+      "category": "sportandleisure",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/Feeries-de-Noel-2026.jpg?width=200",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "times": [
+        "11:00",
+        "20:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours Mirabeau, Parvis des Halles, 11100, NARBONNE",
+      "description": "De quoi s'amuser et vibrer pendant toutes les Féeries, avec de nombreux manèges pour tous les goût et pour tous les âges"
+    },
+    {
+      "id": "myPopover106",
+      "title": "LOTO DE L'USP",
+      "category": "sportandleisure",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/LOTO--10.jpg?width=200",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "times": [
+        "13:30"
+      ],
+      "location": "PORT-LA-NOUVELLE",
+      "address": "197 Rue Alain Colas, 11210, PORT-LA-NOUVELLE",
+      "description": "Loto de l'usp plus de 3500 e de lots à gagner Buvette et crêpes Ouverture des portes 13h30 début des parties 15h"
+    },
+    {
+      "id": "myPopover107",
+      "title": "MARCHÉ DE PLEIN VENT",
+      "category": "animation",
+      "image": "https://cdt11.media.tourinsoft.eu/upload/MARCHE-PLEIN-VENT.jpg?width=200",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "times": [
+        "07:00",
+        "13:00"
+      ],
+      "location": "NARBONNE",
+      "address": "Cours de la République et Cours Mirabeau, 11100, NARBONNE",
+      "description": "Marché de plein vent tous produits en cœur de ville, le long du canal de la Robine. Lors d’événements majeurs ayant lieu sur le Cours Mirabeau et le Cours de la République, le marché est déplacé sur les quais Victor Hugo et Vallière."
     }
   ]
 }
